@@ -1,0 +1,2 @@
+model,eval_scope,num_test_images,imgsz,precision,recall,mAP@0.5,mAP@0.5:0.95,small_precision,small_recall,small_mAP@0.5,small_mAP@0.5:0.95,med_large_mAP@0.5,inference_ms_b1,fps_b1,inference_ms_b16,fps_b16,mean_conf_25,total_detections_conf25
+Baseline YOLOv8n (COCO Pretrained),Shared 6 Categories (VisDrone test-dev),1610,640,0.22392,0.07414,0.05617,0.03009,0.19563,0.05337,0.04381,0.02108,0.27509,8.013,124.79,8.59,116.42,0.45597,7184

@@ -1,0 +1,124 @@
+{
+  "seed": 42,
+  "leakage_check": {
+    "filename_overlaps": {
+      "train_vs_val": 0,
+      "train_vs_test": 0,
+      "val_vs_test": 0
+    },
+    "md5_overlaps": {
+      "train_vs_val": 0,
+      "train_vs_test": 0,
+      "val_vs_test": 0
+    },
+    "leakage_detected": false
+  },
+  "train_subset": {
+    "used": true,
+    "subset_file": "train_subset_2500.txt",
+    "num_images": 2500,
+    "fraction_of_official_train": 0.3863,
+    "valid_annotations": 132224,
+    "class_counts": {
+      "car": 56024,
+      "motor": 11378,
+      "people": 10274,
+      "pedestrian": 30886,
+      "van": 9450,
+      "tricycle": 1727,
+      "truck": 5132,
+      "bicycle": 4012,
+      "awning-tricycle": 1219,
+      "bus": 2122
+    }
+  },
+  "splits": {
+    "train": {
+      "num_images": 6471,
+      "images_with_annotations": 6471,
+      "images_empty_after_filter": 0,
+      "raw_annotations": 353550,
+      "valid_annotations": 343197,
+      "skipped_ignored_region_score0": 10345,
+      "skipped_ignored_category": 0,
+      "skipped_invalid_bbox": 8,
+      "skipped_malformed": 0,
+      "small_objects_640": 310746,
+      "medium_objects_640": 31702,
+      "large_objects_640": 749,
+      "small_ratio_pct": 90.54,
+      "median_area_orig_px": 680.0,
+      "median_area_640_px": 123.09,
+      "class_counts": {
+        "car": 144864,
+        "people": 27056,
+        "van": 24956,
+        "truck": 12875,
+        "motor": 29646,
+        "bicycle": 10479,
+        "tricycle": 4812,
+        "awning-tricycle": 3246,
+        "pedestrian": 79337,
+        "bus": 5926
+      }
+    },
+    "val": {
+      "num_images": 548,
+      "images_with_annotations": 548,
+      "images_empty_after_filter": 0,
+      "raw_annotations": 40169,
+      "valid_annotations": 38759,
+      "skipped_ignored_region_score0": 1410,
+      "skipped_ignored_category": 0,
+      "skipped_invalid_bbox": 0,
+      "skipped_malformed": 0,
+      "small_objects_640": 35827,
+      "medium_objects_640": 2897,
+      "large_objects_640": 35,
+      "small_ratio_pct": 92.44,
+      "median_area_orig_px": 520.0,
+      "median_area_640_px": 127.11,
+      "class_counts": {
+        "car": 14064,
+        "motor": 4886,
+        "people": 5125,
+        "pedestrian": 8844,
+        "awning-tricycle": 532,
+        "tricycle": 1045,
+        "bicycle": 1287,
+        "truck": 750,
+        "van": 1975,
+        "bus": 251
+      }
+    },
+    "test": {
+      "num_images": 1610,
+      "images_with_annotations": 1610,
+      "images_empty_after_filter": 0,
+      "raw_annotations": 77547,
+      "valid_annotations": 75101,
+      "skipped_ignored_region_score0": 2445,
+      "skipped_ignored_category": 0,
+      "skipped_invalid_bbox": 1,
+      "skipped_malformed": 0,
+      "small_objects_640": 69987,
+      "medium_objects_640": 4996,
+      "large_objects_640": 118,
+      "small_ratio_pct": 93.19,
+      "median_area_orig_px": 480.0,
+      "median_area_640_px": 96.97,
+      "class_counts": {
+        "car": 28073,
+        "pedestrian": 21006,
+        "truck": 2659,
+        "motor": 5845,
+        "van": 5771,
+        "awning-tricycle": 599,
+        "people": 6376,
+        "bicycle": 1302,
+        "tricycle": 530,
+        "bus": 2940
+      }
+    }
+  }
+}

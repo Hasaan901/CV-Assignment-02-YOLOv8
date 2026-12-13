@@ -1,0 +1,11 @@
+class_id,class_name,train,val,test
+0,pedestrian,79337,8844,21006
+1,people,27056,5125,6376
+2,bicycle,10479,1287,1302
+3,car,144864,14064,28073
+4,van,24956,1975,5771
+5,truck,12875,750,2659
+6,tricycle,4812,1045,530
+7,awning-tricycle,3246,532,599
+8,bus,5926,251,2940
+9,motor,29646,4886,5845

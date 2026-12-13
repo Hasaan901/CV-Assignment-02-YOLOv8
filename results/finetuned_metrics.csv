@@ -1,0 +1,3 @@
+model,eval_scope,num_test_images,imgsz,precision,recall,mAP@0.5,mAP@0.5:0.95,small_precision,small_recall,small_mAP@0.5,small_mAP@0.5:0.95,med_large_mAP@0.5,inference_ms_b1,fps_b1,inference_ms_b16,fps_b16,mean_conf_25,total_detections_conf25
+Fine-Tuned YOLOv8n (VisDrone),Shared 6 Categories (VisDrone test-dev),1610,640,0.44852,0.29174,0.26844,0.15058,0.39285,0.24659,0.21541,0.11007,0.58685,13.08,76.46,8.665,115.4,0.50129,36158.0
+Fine-Tuned YOLOv8n (VisDrone),Full 10 VisDrone Categories (test-dev),1610,640,0.34339,0.25625,0.2176,0.12028,,,,,,13.08,76.46,8.665,115.4,,

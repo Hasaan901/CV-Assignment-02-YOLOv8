@@ -1,0 +1,4 @@
+split,num_images,images_with_annotations,images_empty_after_filter,raw_annotations,valid_annotations,skipped_ignored_region_score0,skipped_ignored_category,skipped_invalid_bbox,skipped_malformed,small_objects_640,medium_objects_640,large_objects_640,small_ratio_pct,median_area_orig_px,median_area_640_px
+train,6471,6471,0,353550,343197,10345,0,8,0,310746,31702,749,90.54,680.0,123.09
+val,548,548,0,40169,38759,1410,0,0,0,35827,2897,35,92.44,520.0,127.11
+test,1610,1610,0,77547,75101,2445,0,1,0,69987,4996,118,93.19,480.0,96.97

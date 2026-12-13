@@ -1,0 +1,16 @@
+Metric,Baseline YOLOv8n,Fine-Tuned YOLOv8n,Difference,Relative Change (%)
+Precision,0.22392,0.44852,0.2246,100.3
+Recall,0.07414,0.29174,0.2176,293.5
+mAP@0.5,0.05617,0.26844,0.21227,377.91
+mAP@0.5:0.95,0.03009,0.15058,0.12049,400.43
+"Inference time (ms, batch=1)",8.013,13.08,5.067,63.23
+FPS (batch=1),124.79,76.46,-48.33,-38.73
+"Inference time (ms, batch=16)",8.59,8.665,0.075,0.87
+FPS (batch=16),116.42,115.4,-1.02,-0.88
+Small-Object Precision (<32x32 px),0.19563,0.39285,0.19722,100.81
+Small-Object Recall (<32x32 px),0.05337,0.24659,0.19322,362.04
+Small-Object mAP@0.5 (<32x32 px),0.04381,0.21541,0.1716,391.69
+Small-Object mAP@0.5:0.95 (<32x32 px),0.02108,0.11007,0.08899,422.15
+Medium/Large mAP@0.5 (>=32x32 px),0.27509,0.58685,0.31176,113.33
+Mean Confidence (conf >= 0.25),0.45597,0.50129,0.04532,9.94
+Total Detections (conf >= 0.25),7184.0,36158.0,28974.0,403.31

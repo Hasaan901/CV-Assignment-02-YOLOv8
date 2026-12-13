@@ -1,0 +1,121 @@
+{
+  "model": "Fine-Tuned YOLOv8n (Full 10-Class VisDrone)",
+  "num_test_images": 1610,
+  "imgsz": 640,
+  "precision": 0.34339,
+  "recall": 0.25625,
+  "mAP50": 0.2176,
+  "mAP50_95": 0.12028,
+  "per_class": [
+    {
+      "Class": "pedestrian",
+      "Images": 1197,
+      "Instances": 21006,
+      "Box-P": 0.36076,
+      "Box-R": 0.20356,
+      "Box-F1": 0.26026,
+      "mAP50": 0.17219,
+      "mAP75": 0.03702,
+      "mAP50-95": 0.06622
+    },
+    {
+      "Class": "people",
+      "Images": 797,
+      "Instances": 6376,
+      "Box-P": 0.42791,
+      "Box-R": 0.06854,
+      "Box-F1": 0.11815,
+      "mAP50": 0.0799,
+      "mAP75": 0.0123,
+      "mAP50-95": 0.0252
+    },
+    {
+      "Class": "bicycle",
+      "Images": 377,
+      "Instances": 1302,
+      "Box-P": 0.23621,
+      "Box-R": 0.03763,
+      "Box-F1": 0.06492,
+      "mAP50": 0.04491,
+      "mAP75": 0.01243,
+      "mAP50-95": 0.01689
+    },
+    {
+      "Class": "car",
+      "Images": 1530,
+      "Instances": 28073,
+      "Box-P": 0.51983,
+      "Box-R": 0.65885,
+      "Box-F1": 0.58115,
+      "mAP50": 0.60685,
+      "mAP75": 0.36619,
+      "mAP50-95": 0.3536
+    },
+    {
+      "Class": "van",
+      "Images": 1168,
+      "Instances": 5771,
+      "Box-P": 0.27172,
+      "Box-R": 0.34448,
+      "Box-F1": 0.3038,
+      "mAP50": 0.24185,
+      "mAP75": 0.15816,
+      "mAP50-95": 0.14722
+    },
+    {
+      "Class": "truck",
+      "Images": 750,
+      "Instances": 2659,
+      "Box-P": 0.33974,
+      "Box-R": 0.33998,
+      "Box-F1": 0.33986,
+      "mAP50": 0.26748,
+      "mAP75": 0.17245,
+      "mAP50-95": 0.16226
+    },
+    {
+      "Class": "tricycle",
+      "Images": 245,
+      "Instances": 530,
+      "Box-P": 0.20776,
+      "Box-R": 0.15283,
+      "Box-F1": 0.17611,
+      "mAP50": 0.09225,
+      "mAP75": 0.04135,
+      "mAP50-95": 0.0446
+    },
+    {
+      "Class": "awning-tricycle",
+      "Images": 233,
+      "Instances": 599,
+      "Box-P": 0.24456,
+      "Box-R": 0.09516,
+      "Box-F1": 0.13701,
+      "mAP50": 0.0819,
+      "mAP75": 0.04804,
+      "mAP50-95": 0.04598
+    },
+    {
+      "Class": "bus",
+      "Images": 838,
+      "Instances": 2940,
+      "Box-P": 0.498,
+      "Box-R": 0.4517,
+      "Box-F1": 0.47372,
+      "mAP50": 0.43278,
+      "mAP75": 0.32579,
+      "mAP50-95": 0.28635
+    },
+    {
+      "Class": "motor",
+      "Images": 794,
+      "Instances": 5845,
+      "Box-P": 0.32742,
+      "Box-R": 0.20975,
+      "Box-F1": 0.2557,
+      "mAP50": 0.15593,
+      "mAP75": 0.02705,
+      "mAP50-95": 0.05449
+    }
+  ]
+}

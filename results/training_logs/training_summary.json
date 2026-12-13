@@ -1,0 +1,30 @@
+{
+  "total_epochs_completed": 25,
+  "best_epoch": 25,
+  "best_val_precision": 0.3689,
+  "best_val_recall": 0.28447,
+  "best_val_mAP50": 0.25307,
+  "best_val_mAP50_95": 0.14048,
+  "final_train_box_loss": 1.54118,
+  "final_val_box_loss": 1.56737,
+  "final_train_cls_loss": 1.09061,
+  "final_val_cls_loss": 1.13442,
+  "final_train_dfl_loss": 0.90366,
+  "final_val_dfl_loss": 0.90659,
+  "environment": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "python": "3.14.6",
+    "torch": "2.15.0",
+    "device_selected": "mps",
+    "cpu_count": 10,
+    "epochs_configured": 25,
+    "batch_size": 16,
+    "imgsz": 640,
+    "lr0": 0.001,
+    "optimizer": "AdamW",
+    "patience": 10,
+    "seed": 42,
+    "amp": false
+  }
+}
