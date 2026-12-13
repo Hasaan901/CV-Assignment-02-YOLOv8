@@ -1,0 +1,44 @@
+# YOLOv8n Fine-Tuning Configuration for VisDrone2019-DET
+# Initial Assignment Specification vs Hardware-Verified Execution Configuration
+
+experiment:
+  name: yolov8n_visdrone_finetune
+  seed: 42
+  deterministic: true
+
+model:
+  architecture: yolov8n
+  pretrained_weights: yolov8n.pt
+
+data:
+  data_yaml: configs/data.yaml
+  imgsz: 640
+
+training:
+  # Hardware check: Apple M4 MacBook Air (16 GB unified memory, MPS enabled, fanless)
+  # Full 6,471-image epoch averaged ~270s (~4.5 min/epoch -> ~3.75h for 50 epochs).
+  # Adjusted to 25 epochs on a deterministic stratified 2,500-image training subset (~40% of train)
+  # while keeping the full official validation (548) and test-dev (1,610) splits intact.
+  epochs: 25
+  batch: 16
+  imgsz: 640
+  lr0: 0.001
+  optimizer: AdamW
+  patience: 10
+  device: auto   # Automatically selects cuda -> mps -> cpu
+  workers: 4
+  cos_lr: true
+  amp: false     # MPS fp16 amp can be unstable; fp32 on M4 MPS is stable and reproducible
+  plots: true
+  save: true
+  save_period: 5
+  val: true
+
+evaluation:
+  imgsz: 640
+  batch_size: 16
+  conf_eval: 0.001   # Standard low conf threshold for mAP/PR curve calculation
+  conf_vis: 0.25     # Visualization & real-time demo confidence threshold
+  iou_nms: 0.65
+  max_det: 300       # VisDrone scenes are dense/crowded
+  small_object_area_px_640: 1024  # 32x32 pixels at 640x640 resolution (COCO small object criterion)

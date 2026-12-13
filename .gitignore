@@ -1,0 +1,29 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets & caches (do not upload large raw datasets to GitHub)
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.cache
+
+# Temporary / local OS files
+.DS_Store
+.ipynb_checkpoints/
+runs/
+
+# Pretrained base weights (auto-downloaded by ultralytics)
+yolov8n.pt
+
+# Credentials
+.env
+*.pem
+*.key
+kaggle.json
